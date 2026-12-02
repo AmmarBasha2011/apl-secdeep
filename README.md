@@ -476,7 +476,6 @@ pip install certifi cffi cryptography google-api-core google-auth protobuf googl
 | `أمان_مصفوفة_فهرس` | `idna.uts46data.array.index` | دالة |
 | `أمان_مصفوفة_قائمة` | `idna.uts46data.array.fromlist` | دالة |
 | `أمان_مصفوفة_قائمة_2` | `idna.uts46data.array.tolist` | دالة |
-| `أمان_مصفوفة_مسح` | `idna.uts46data.array.clear` | دالة |
 | `أمان_مصفوفة_ملف` | `idna.uts46data.array.tofile` | دالة |
 | `أمان_مصفوفة_من` | `idna.uts46data.array.fromfile` | دالة |
 | `أمان_مصفوفة_وسّع` | `idna.uts46data.array.extend` | دالة |
@@ -603,7 +602,6 @@ pip install certifi cffi cryptography google-api-core google-auth protobuf googl
 | `استهلاك_تعداد` | `google.protobuf.text_format.Tokenizer.ConsumeEnum` | دالة |
 | `استهلاك_تعليق` | `google.protobuf.text_format.Tokenizer.ConsumeComment` | دالة |
 | `استهلاك_تعليق_أو_ترايلينج_تعليق` | `google.protobuf.text_format.Tokenizer.ConsumeCommentOrTrailingComment` | دالة |
-| `استهلاك_رابط_أحرف` | `google.protobuf.text_format.Tokenizer.ConsumeUrlChars` | دالة |
 | `استهلاك_صحيح` | `google.protobuf.text_format.Tokenizer.ConsumeInteger` | دالة |
 | `استهلاك_عائم` | `google.protobuf.text_format.Tokenizer.ConsumeFloat` | دالة |
 | `استهلاك_معرّف` | `google.protobuf.text_format.Tokenizer.ConsumeIdentifier` | دالة |
@@ -735,7 +733,6 @@ pip install certifi cffi cryptography google-api-core google-auth protobuf googl
 | `بروتوكول_جيسون_تسلسل` | `google.protobuf.proto_json.serialize` | دالة |
 | `بروتوكول_جيسون_حلل` | `google.protobuf.proto_json.parse` | دالة |
 | `بروتوكول_جيسون_نوع` | `google.protobuf.proto_json.Type` | دالة |
-| `بروتوكول_حدود_ميزة` | `google.protobuf.descriptor_pb2.FeatureSet.ProtoLimitsFeature` | دالة |
 | `بروتوكول_مسح_حقل` | `google.protobuf.proto.clear_field` | دالة |
 | `بروتوكول_نص_اختياري` | `google.protobuf.proto_text.Optional` | دالة |
 | `بروتوكول_نص_تسلسل` | `google.protobuf.proto_text.serialize` | دالة |
@@ -896,7 +893,6 @@ pip install certifi cffi cryptography google-api-core google-auth protobuf googl
 | `جيتوينيررور` | `cffi.FFI.getwinerror` | دالة |
 | `جيسون_تنسيق_حلل_خطأ` | `google.protobuf.json_format.ParseError` | دالة |
 | `جيسون_تنسيق_خطأ` | `google.protobuf.json_format.Error` | دالة |
-| `جيسون_خيارات_بب_2_جيسون_تعداد_قيمة_خيارات` | `google.protobuf.json_options_pb2.JsonEnumValueOptions` | دالة |
 | `جينيراتيس_بايثون_وحدة` | `cffi.verifier.Verifier.generates_python_module` | دالة |
 | `جينيراليزيد_وقت` | `cryptography.hazmat.asn1.GeneralizedTime` | دالة |
 | `حجة_بب_2_دالة_خيارات` | `google.protobuf.descriptor_pb2.MethodOptions` | دالة |
@@ -914,11 +910,8 @@ pip install certifi cffi cryptography google-api-core google-auth protobuf googl
 | `حجة_تجمع_عيّن_ميزة_عيّن_افتراضيات` | `google.protobuf.proto_json.DescriptorPool.SetFeatureSetDefaults` | دالة |
 | `حجة_قاعدة` | `google.protobuf.descriptor.DescriptorBase` | دالة |
 | `حجة_قاعدة_أضف` | `google.protobuf.descriptor_database.DescriptorDatabase.Add` | دالة |
-| `حجة_قاعدة_اختياري` | `google.protobuf.descriptor_database.Optional` | دالة |
 | `حجة_قاعدة_خطأ` | `google.protobuf.descriptor_database.Error` | دالة |
-| `حجة_قاعدة_قاموس` | `google.protobuf.descriptor_database.Dict` | دالة |
 | `حجة_قاعدة_كونفليكتينج_ديفينيتيون_خطأ` | `google.protobuf.descriptor_database.DescriptorDatabaseConflictingDefinitionError` | دالة |
-| `حجة_قاعدة_مكرّر` | `google.protobuf.descriptor_database.Iterator` | دالة |
 | `حجة_ميتا` | `google.protobuf.descriptor.DescriptorMetaclass` | دالة |
 | `حجم_تام` | `cryptography.hazmat.asn1.Size.exact` | دالة |
 | `حدّث_إلى` | `cryptography.cobblestone.Cobblestone128Decryptor.update_into` | دالة |
@@ -1032,7 +1025,6 @@ pip install certifi cffi cryptography google-api-core google-auth protobuf googl
 | `رسالة_قائمة_حقول` | `google.protobuf.any.Message.ListFields` | دالة |
 | `رسالة_له_امتداد` | `google.protobuf.any.Message.HasExtension` | دالة |
 | `رسالة_له_حقل` | `google.protobuf.any.Message.HasField` | دالة |
-| `رسالة_مجمّد_نسخة_خطأ` | `google.protobuf.message.FrozenInstanceError` | دالة |
 | `رسالة_مجهول_حقول` | `google.protobuf.any.Message.UnknownFields` | دالة |
 | `رسالة_مسح` | `google.protobuf.any.Message.Clear` | دالة |
 | `رسالة_مسح_امتداد` | `google.protobuf.any.Message.ClearExtension` | دالة |
@@ -1242,8 +1234,6 @@ pip install certifi cffi cryptography google-api-core google-auth protobuf googl
 | `فريسهيست_CRL_عام_بايتات` | `cryptography.x509.FreshestCRL.public_bytes` | دالة |
 | `فرّد_استعلام_معاملات` | `google.api_core.rest_helpers.flatten_query_params` | دالة |
 | `فشل_مسبق` | `google.api_core.exceptions.FailedPrecondition` | دالة |
-| `فقط_حوّل_صف` | `pycparser.ast_transforms.Tuple` | دالة |
-| `فقط_حوّل_قائمة` | `pycparser.ast_transforms.List` | دالة |
 | `فقط_سومي_أسباب` | `cryptography.x509.IssuingDistributionPoint.only_some_reasons` | دالة |
 | `فقط_يحتوي_سمة_شهادات` | `cryptography.x509.IssuingDistributionPoint.only_contains_attribute_certs` | دالة |
 | `فقط_يحتوي_مستخدم_شهادات` | `cryptography.x509.IssuingDistributionPoint.only_contains_user_certs` | دالة |
@@ -1380,7 +1370,6 @@ pip install certifi cffi cryptography google-api-core google-auth protobuf googl
 | `مجهول_حقول` | `google.protobuf.any.Any.UnknownFields` | دالة |
 | `محاولة_استهلاك` | `google.protobuf.text_format.Tokenizer.TryConsume` | دالة |
 | `محاولة_استهلاك_بايت_نص` | `google.protobuf.text_format.Tokenizer.TryConsumeByteString` | دالة |
-| `محاولة_استهلاك_رابط_أحرف` | `google.protobuf.text_format.Tokenizer.TryConsumeUrlChars` | دالة |
 | `محاولة_استهلاك_صحيح` | `google.protobuf.text_format.Tokenizer.TryConsumeInteger` | دالة |
 | `محاولة_استهلاك_عائم` | `google.protobuf.text_format.Tokenizer.TryConsumeFloat` | دالة |
 | `محاولة_استهلاك_معرّف` | `google.protobuf.text_format.Tokenizer.TryConsumeIdentifier` | دالة |
