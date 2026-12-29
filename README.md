@@ -1,3 +1,5 @@
+Last updated: 2026-12-03
+
 # مكتبة secdeep للغة APL
 
 كلمات عربية للغة APL تلف certifi, cffi, cryptography, google, googleapiclient, idna, jwt, proto, pycparser, uritemplate.
